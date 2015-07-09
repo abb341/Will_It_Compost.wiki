@@ -10,7 +10,7 @@ This app is targeting people from English speaking countries, aged 8 and older, 
 ###External Services
 Parse API
 ###Screens
-Search View Controller
+Title Screen - Tap Button - TabBar[Search Screen - Settings Screen]
 ###View/View Controllers/Classes
 ###Data Models
 
