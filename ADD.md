@@ -10,7 +10,7 @@ This app is targeting people from English speaking countries, aged 8 and older, 
 ###External Services
 Parse API
 ###Screens
-Title Screen - Tap Button - TabBar[Search Screen - Settings Screen]
+Start at title screen. Tap anywhere to continue (button with no text) to the tab bar controller that holds the search screen and the settings screen. From the settings screen, tap on the Why Compost? button to go to the Why Compost? screen, tap on the About button go to the learn more screen, and tap on the Credits button to go to the Credits screen.
 ###View/View Controllers/Classes
 ###Data Models
 
