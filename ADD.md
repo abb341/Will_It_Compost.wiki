@@ -5,6 +5,7 @@ Is It Compostable? is an app to facilitate the process of composting. It makes c
 This app is targeting people from English speaking countries, aged 8 and older, who care about the environment, and often run into compost bins. It is targeting people during eating hours who are often in a rush to get to another place. 
 
 ##Experience
+Two friends are eating out for lunch. When they finish, they get up to throw away their food and are encountered with a situation. Not only is there a trash can but there is also a compost bin as well. They then pull out the Is It Compostable? app and determine which items are compostable and which are not. Now, they will have learned something new for the future and they will have done something good for the environment.
 
 ##Technical
 ###External Services
