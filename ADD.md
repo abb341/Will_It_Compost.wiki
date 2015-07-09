@@ -19,7 +19,7 @@ Rate and Share Pop Up View, Remove Ads Pop Up View
 
 Classes: Item, ItemTableViewCell
 ###Data Models
-Item: productName (String), imageFile, isCompostable (String), Category (String)
+Item: productName (String), imageFile, isCompostable (String)
 
 ##MVP Milestones
 Week 4
