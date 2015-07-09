@@ -26,7 +26,7 @@ Week 4
 -50 Items Listed in Database
 -Complete Why Compost? Screen
 -Complete About Screen
--Remove Item Display View Controller & Save For a Future Update
+-Remove Item Display View Controller & Save For a Future Update...Replace this with a much simpler Learn More option
 
 Week 5
 -Rate and Share Button Lets Users Share This App on Facebook
