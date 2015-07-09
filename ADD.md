@@ -8,6 +8,7 @@ This app is targeting people from English speaking countries, aged 8 and older, 
 
 ##Technical
 ###External Services
+Parse API
 ###Screens
 ###View/View Controllers/Classes
 ###Data Models
