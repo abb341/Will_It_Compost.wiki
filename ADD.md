@@ -10,7 +10,7 @@ This app is targeting people from English speaking countries, aged 8 and older, 
 ###External Services
 Parse API
 ###Screens
-Start at title screen. Tap anywhere to continue (button with no text) to the tab bar controller that holds the search screen and the settings screen. From the settings screen, tap on the Why Compost? button to go to the Why Compost? screen, tap on the About button go to the learn more screen, and tap on the Credits button to go to the Credits screen.
+Start at the title screen. The title screen shows the title of the app and a label that says "Tap anywhere to continue." Tap anywhere to continue on to the tab bar controller. The tab bar controller holds the search screen and the settings screen. The Search Screen is a tableview showing images of items along with their names and a yes or no answer to whether they are compostable. There is also a search bar at the top so that the user can search for items. The settings screen has 5 buttons. The Why Compost? button leads you to a screen that tells the user about why composting is important. The About button leads you to a screen that tells the user about the app and the developer. The Credits button leads to a screen that gives credit to the sources who created some of the images and icons that were used. The Rate and Share button allows the user to rate the app and share it with friends. The remove ads button prompts the user to make an in app purchase of $0.99 to remove ads.
 ###View/View Controllers/Classes
 ###Data Models
 
