@@ -17,9 +17,13 @@ Start at the title screen. The title screen shows the title of the app and a lab
 
 ##MVP Milestones
 Week 4
+
 -50 Items Listed in Database
+
 -Complete Why Compost? Screen
+
 -Complete About Screen
+
 Week 5
 -Rate and Share Button Lets Users Share This App on Facebook
 -Put iAds Banner on TitleScreen
