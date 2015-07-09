@@ -17,25 +17,27 @@ Start at the title screen. The title screen shows the title of the app and a lab
 
 ##MVP Milestones
 Week 4
-
 -50 Items Listed in Database
-
 -Complete Why Compost? Screen
-
 -Complete About Screen
 
 Week 5
 -Rate and Share Button Lets Users Share This App on Facebook
 -Put iAds Banner on TitleScreen
+-Write Basic Instructions for New Users
 -100 Items Listed in Database
+
 Week 6
 -Fix All Remaining Memory Allocation Issues
 -Test With 5 Users (Pay Attention to Time it Takes to Load Data From Parse)
 -200 Items Listed in Database
 -Complete MVP
+
 Week 7
 -Complete All UI Graphics
+-Add Basic Instructions for New Users
 -300 Items Listed in Database
+
 Week 8
 -App Logo
 -Launch Screen
